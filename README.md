@@ -29,5 +29,5 @@
 
 1. Clone the repo:  
    ```bash
-   git clone https://github.com/parththakur6feb/Ai-vision-for-blind.git
+   git clone https://github.com/Aditya9205/Ai-vision-for-blind.git
    cd Ai-vision-for-blind
